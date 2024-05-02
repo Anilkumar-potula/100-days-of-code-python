@@ -18,4 +18,4 @@ e.g.
 
 ![](images/166763fa-5f1e-436e-a071-230875726a8c.004.png)
 
-[SOLUTION](https://gist.github.com/TheMuellenator/7c6a08a3df3b94a28d1a867628481910)
+
