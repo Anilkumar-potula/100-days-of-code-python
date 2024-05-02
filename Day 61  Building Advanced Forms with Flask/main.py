@@ -1,9 +1,8 @@
 from flask import Flask, render_template
+from flask_bootstrap import Bootstrap
 from flask_wtf import FlaskForm
 from wtforms import StringField, SubmitField, PasswordField
 from wtforms.validators import DataRequired, Email, Length
-from flask_bootstrap import Bootstrap
-
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = "my-secret-key"
