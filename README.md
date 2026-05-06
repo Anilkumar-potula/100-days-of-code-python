@@ -1,3 +1,4 @@
+Created By: Anilkumar
 <h1 align="center">100 Days of Code: The Complete Python Pro Bootcamp
 </h1>
 
@@ -154,22 +155,19 @@ Most projects ideas come from the Udemy course: [100 Days of Code: The Complete 
 - Web Design
 - Deployment with GitHub Pages, Heroku and GUnicorn
 
-<!-- Updated on Sun Nov 29 23:47:01 IST 2026 -->
+
+
+<!-- Updated on Mon Nov 30 00:03:06 IST 2026 -->
 <!--  -->
 <!--  -->
 <!--  -->
 
-<!-- Updated on Sun Nov 29 23:48:10 IST 2026 -->
+<!-- Updated on Mon Nov 30 00:04:29 IST 2026 -->
 <!--  -->
 <!--  -->
 <!--  -->
 
-<!-- Updated on Sun Nov 29 23:50:09 IST 2026 -->
-<!--  -->
-<!--  -->
-<!--  -->
-
-<!-- Updated on Sun Nov 29 23:50:43 IST 2026 -->
+<!-- Updated on Mon Nov 30 00:06:12 IST 2026 -->
 <!--  -->
 <!--  -->
 <!--  -->
